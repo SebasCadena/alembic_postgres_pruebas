@@ -1,9 +1,7 @@
 from sqlalchemy import String, Boolean, DateTime, func
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 from datetime import datetime
-
-class Base(DeclarativeBase):
-    pass
+from config.config import Base
 
 class User(Base):
     __tablename__ = "users"
